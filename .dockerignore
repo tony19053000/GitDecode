@@ -1,0 +1,23 @@
+Dockerfile
+.dockerignore
+.git
+.gitignore
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info
+.venv
+venv
+
+.env
+sessions/
+app.log
+*.log
+
+# Exclude non-essential docs (keep README.md for reference)
+CONTRIBUTING.md
+CODE_OF_CONDUCT.md
+SECURITY.md
+*.yaml
